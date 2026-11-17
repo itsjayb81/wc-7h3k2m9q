@@ -236,6 +236,30 @@ footer{position:relative;min-height:72svh;background:var(--field-1);color:var(--
 .cr{position:relative;min-height:340px}
 .cr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 @media (max-width:760px){.cgrid{grid-template-columns:1fr}.cr{min-height:240px}}
+
+/* end of lease: homes and apartments */
+.eol{padding:clamp(80px,10vw,160px) var(--m);background:var(--surface)}
+.eol .top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,72px)}
+.eol h2{font-size:var(--step-head);line-height:.98;letter-spacing:-.035em;font-weight:800}
+.eol .top p{font-size:var(--step-lead);line-height:1.35;max-width:26em}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,20px)}
+.tier{background:var(--water);color:var(--water-ink);padding:clamp(24px,3vw,44px);display:grid;gap:6px}
+.tier .bed{font-size:var(--step-small);letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.tier .from{font-size:var(--step-small);margin-top:10px;opacity:.85}
+.tier .amt{font-size:clamp(2.5rem,1.4rem + 3.6vw,4.5rem);line-height:1;letter-spacing:-.035em;font-weight:800}
+.tier .std{font-size:var(--step-small);opacity:.85}
+.eol .fine{margin-top:16px;font-size:var(--step-small);color:var(--muted)}
+.eol .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);margin-top:clamp(40px,6vw,88px)}
+.eol h3{font-size:var(--step-lead);font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.eol .inc{list-style:none;columns:2;column-gap:28px}
+.eol .inc li{padding:8px 0 8px 1.4em;position:relative;border-top:1px solid #d6dccb;break-inside:avoid;font-size:1rem}
+.eol .inc li::before{content:"\2713";position:absolute;left:0;color:var(--water);font-weight:800}
+.eol .extras{font-size:var(--step-body);color:var(--ink);line-height:1.6}
+.eol .extras+h3{margin-top:28px}
+.eol .why{font-size:var(--step-body)}
+.eol .cta{margin-top:clamp(32px,4vw,56px);display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.eol .cta a.tel{font-size:var(--step-statement);font-weight:800;letter-spacing:-.02em;text-decoration:none}
+@media (max-width:760px){.eol .top,.eol .cols{grid-template-columns:1fr}.tiers{grid-template-columns:1fr}.eol .inc{columns:1}}
 </style>
 <noscript><style>.rise{opacity:1!important;transform:none!important}.hl span i{transform:none!important}.hero .sub{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -277,7 +301,7 @@ footer{position:relative;min-height:72svh;background:var(--field-1);color:var(--
       <li class="row rise" data-d="1" tabindex="0" data-i="0" data-t="Offices and retail stores, including after hours so your team is not disturbed. Janitorial, restrooms, safe rubbish removal and recycling, car parks."><b>Commercial cleaning</b><small>Offices and stores</small></li>
       <li class="row rise" data-d="1" tabindex="0" data-i="1" data-t="Over 270 retail store floors. Back to a gleaming finish, tailored to your budget, with generic or Green Tick approved products."><b>Strip and seal</b><small>Retail floors</small></li>
       <li class="row rise" data-d="2" tabindex="0" data-i="2" data-t="High-pressure steam, carpet steam cleaning with hot water extraction, upholstery, deodorising and carpet dry cleaning."><b>Steam cleaning</b><small>Carpet and upholstery</small></li>
-      <li class="row rise" data-d="2" tabindex="0" data-i="3" data-t="From a once-over to a deep clean. Skirting boards, walls, carpets, hard floors, kitchens, bathrooms, vents and windows."><b>End of lease and builders clean</b><small>One-off jobs</small></li>
+      <li class="row rise" data-d="2" tabindex="0" data-i="3" data-t="Homes and apartments from $399, plus builders cleans. Skirting boards, walls, carpets, hard floors, kitchens, bathrooms, vents and windows. See the end of lease prices below."><b>End of lease and builders clean</b><small>One-off jobs</small></li>
       <li class="row rise" data-d="3" tabindex="0" data-i="4" data-t="Inside and out, streak free. Blinds, high pressure cleaning, and regular or twice-a-year schedules."><b>Window cleaning</b><small>Regular or twice a year</small></li>
       <li class="row rise" data-d="3" tabindex="0" data-i="5" data-t="Colour-coded buckets, mops and rags to stop cross contamination. Eco-friendly products and tagged electrical equipment."><b>Safe, colour-coded cleaning</b><small>Every site</small></li>
     </ul>
@@ -290,6 +314,44 @@ footer{position:relative;min-height:72svh;background:var(--field-1);color:var(--
     <img src="img/bathroom-mop.jpg" width="426" height="557" alt="A Wipe Clean cleaner mopping a washroom floor" loading="lazy">
     <img src="img/windows-night.jpg" width="428" height="565" alt="A Wipe Clean cleaner cleaning glass at night" loading="lazy">
     <img src="img/caddy.jpg" width="326" height="564" alt="A Wipe Clean cleaner carrying a colour-coded caddy" loading="lazy">
+  </div>
+</section>
+
+<section class="eol" id="end-of-lease" aria-labelledby="eol-h">
+  <div class="top">
+    <h2 id="eol-h" class="rise">End of lease cleaning</h2>
+    <p class="rise" data-d="1">A thorough vacate clean for Melbourne homes and apartments. Free, no-obligation quote.</p>
+  </div>
+  <div class="tiers rise">
+    <div class="tier"><span class="bed">2 bedrooms</span><span class="from">From</span><span class="amt">$399</span><span class="std">Standard empty property</span></div>
+    <div class="tier"><span class="bed">3 bedrooms</span><span class="from">From</span><span class="amt">$499</span><span class="std">Standard empty property</span></div>
+    <div class="tier"><span class="bed">4 bedrooms</span><span class="from">From</span><span class="amt">$649</span><span class="std">Standard empty property</span></div>
+  </div>
+  <p class="fine rise">Prices include GST. Final quote depends on property size, bathrooms and condition. Pricing is an introductory guide only. Additional charges may apply for heavy build-up, furnished properties or extra services.</p>
+  <div class="cols">
+    <div class="rise">
+      <h3>Your end of lease clean includes</h3>
+      <ul class="inc">
+        <li>Kitchen surfaces, cupboards and splashback</li>
+        <li>Floors vacuumed and mopped</li>
+        <li>Oven, cooktop and rangehood</li>
+        <li>Interior windows, sills and tracks</li>
+        <li>Bathrooms, shower, bath and toilets</li>
+        <li>Doors, switches and visible marks</li>
+        <li>Dusting, cobweb removal and skirting boards</li>
+        <li>Laundry and general living areas</li>
+      </ul>
+    </div>
+    <div class="rise" data-d="1">
+      <h3>Optional extras</h3>
+      <p class="extras">Carpet steam cleaning, full wall washing, exterior windows, blinds, balcony, garage.</p>
+      <h3>Why choose Wipe Clean Services</h3>
+      <p class="why">Experienced Melbourne cleaners. Fully insured. Security-checked team. Eco-friendly products. No subcontracting.</p>
+    </div>
+  </div>
+  <div class="cta rise">
+    <a class="btn" href="mailto:wipecleanservices@gmail.com?subject=End%20of%20lease%20quote&body=Address%3A%0ABedrooms%3A%0AMove-out%20date%3A">Get an end of lease quote</a>
+    <a class="tel" href="tel:0468914473">0468 914 473</a>
   </div>
 </section>
 
