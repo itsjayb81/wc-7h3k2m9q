@@ -260,6 +260,21 @@ footer{position:relative;min-height:72svh;background:var(--field-1);color:var(--
 .eol .cta{margin-top:clamp(32px,4vw,56px);display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
 .eol .cta a.tel{font-size:var(--step-statement);font-weight:800;letter-spacing:-.02em;text-decoration:none}
 @media (max-width:760px){.eol .top,.eol .cols{grid-template-columns:1fr}.tiers{grid-template-columns:1fr}.eol .inc{columns:1}}
+
+/* our team */
+.team{padding:clamp(80px,10vw,160px) var(--m);background:var(--bg);display:grid;grid-template-columns:34% 1fr;gap:clamp(24px,4vw,60px)}
+.team h2{font-size:var(--step-head);line-height:.98;letter-spacing:-.035em;font-weight:800}
+.team .lead{font-size:var(--step-lead);line-height:1.35;margin-top:20px;max-width:16em;color:var(--muted)}
+.team ul{list-style:none}
+.team li{display:grid;grid-template-columns:1fr 1.6fr;gap:8px 28px;padding:20px 0;border-top:1px solid #d6dccb}
+.team li:last-child{border-bottom:1px solid #d6dccb}
+.team li b{font-size:var(--step-lead);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.team li span{font-size:1.0625rem;color:var(--ink)}
+@media (max-width:760px){.team{grid-template-columns:1fr}.team li{grid-template-columns:1fr}}
+.topnav{position:absolute;top:22px;left:var(--m);z-index:3;display:flex;gap:22px;font-weight:500;font-size:1rem}
+.topnav a{text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
+.topnav a:hover{border-color:var(--water)}
+@media (max-width:760px){.topnav{gap:14px;font-size:.9375rem}.hero .btn{padding:10px 14px;font-size:.9375rem}}
 </style>
 <noscript><style>.rise{opacity:1!important;transform:none!important}.hl span i{transform:none!important}.hero .sub{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -269,6 +284,7 @@ footer{position:relative;min-height:72svh;background:var(--field-1);color:var(--
 
 <header class="hero" id="top">
   <div class="sea"></div>
+  <nav class="topnav" aria-label="Page"><a href="#our-team">Our Team</a><a href="#end-of-lease">End of lease</a></nav>
   <a class="brand" href="#top"><img src="img/logo.png" width="400" height="100" alt="Wipe Clean Services"></a>
   <a class="btn" href="mailto:wipecleanservices@gmail.com?subject=Quote%20request&body=Site%20and%20job%3A%20">Get a free quote</a>
   <h1 class="hl above" aria-label="Clean by morning. Wipe Clean Services, commercial cleaning for Melbourne offices and retail stores.">
@@ -380,6 +396,22 @@ footer{position:relative;min-height:72svh;background:var(--field-1);color:var(--
     <img src="img/strip-aisle.jpg" width="321" height="563" alt="A long store aisle with a freshly sealed floor" loading="lazy">
     <img src="img/strip-wide.jpg" width="887" height="500" alt="A retail floor, sealed and shining under the shop lights" loading="lazy">
   </div>
+</section>
+
+<section class="team" id="our-team" aria-labelledby="team-h">
+  <div>
+    <h2 id="team-h" class="rise">Our team</h2>
+    <p class="lead rise" data-d="1">Chosen for industry experience, trained by our own managers.</p>
+  </div>
+  <ul>
+    <li class="rise"><b>Carefully chosen</b><span>Picked for industry-specific knowledge and experience, then security-checked.</span></li>
+    <li class="rise"><b>Trained</b><span>Every cleaner does a two-week induction with our Area Managers.</span></li>
+    <li class="rise"><b>Easy to talk to</b><span>All our cleaners speak English, so communication is direct. They wear Wipe Clean uniforms and are easy to identify.</span></li>
+    <li class="rise"><b>Paid properly</b><span>Our cleaners are paid Award wages.</span></li>
+    <li class="rise"><b>There when you need us</b><span>Cleaners work to your schedule and are available on holidays, including Sundays. Routines can change when your needs do.</span></li>
+    <li class="rise"><b>Supervised</b><span>Regular site supervision and internal audits by our Area Managers, who are contactable 24/7.</span></li>
+    <li class="rise"><b>Easy to raise a problem</b><span>Send a complaint, suggestion or change request by website, email or phone, or use the record book left at each site.</span></li>
+  </ul>
 </section>
 
 <section class="clients" aria-labelledby="clients-h">
